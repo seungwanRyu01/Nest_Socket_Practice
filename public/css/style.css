@@ -1,0 +1,58 @@
+body {
+  background-color: black;
+}
+
+.bg_nest_color {
+  background-color: rgb(217, 19, 70);
+}
+
+#room_box {
+  color: darkcyan;
+  float: left;
+  overflow: hidden;
+  width: 40%;
+  border-right: 1px solid #c4c4c4;
+}
+
+#chatting_box {
+  float: left;
+  width: 60%;
+}
+
+.recent_heading {
+  float: left;
+  width: 40%;
+}
+
+.recent_heading h4 {
+  color: #05728f;
+  font-size: 25px;
+  margin: auto;
+}
+
+.headind_srch {
+  padding: 10px 29px 15px 20px;
+  overflow: hidden;
+  border-bottom: 1px solid #c4c4c4;
+}
+
+.chatroom_btn_place {
+  position: relative;
+}
+.chatroom_btn {
+  background: #05728f none repeat scroll 0 0;
+  border: medium none;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  font-size: 17px;
+  height: 33px;
+  float: right;
+  margin-left: 10px;
+  width: 33px;
+}
+
+.inbox_chat {
+  height: 550px;
+  overflow-y: scroll;
+}
